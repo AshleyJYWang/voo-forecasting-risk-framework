@@ -1,0 +1,10 @@
+target,metric,final_value,method,confidence,final_value_pct
+target_return_12m,Expected 12-month return,0.15581323933695831,10-year rolling historical mean,medium,15.6%
+target_return_24m,Expected 24-month return,0.30858554775012537,10-year rolling historical mean,medium,30.9%
+target_negative_12m,Probability 12-month return is negative,0.11666666666666667,10-year rolling historical event rate,medium-low,11.7%
+target_negative_24m,Probability 24-month return is negative,0.008333333333333333,10-year rolling historical event rate,low because 24m negative events are rare,0.8%
+target_max_drawdown_12m,Expected max drawdown over next 12 months,-0.0941855392335386,10-year rolling historical mean,medium,-9.4%
+target_max_drawdown_24m,Expected max drawdown over next 24 months,-0.1368041125740268,10-year rolling historical mean,medium,-13.7%
+target_drawdown_10pct_12m,Probability of -10% drawdown within 12 months,0.31666666666666665,10-year rolling historical event rate,medium,31.7%
+target_drawdown_20pct_12m,Probability of -20% drawdown within 12 months,0.058333333333333334,10-year rolling historical event rate,medium-low,5.8%
+target_drawdown_30pct_24m,Probability of -30% drawdown within 24 months,0.0,10-year rolling historical event rate,low because extreme drawdown events are rare,0.0%

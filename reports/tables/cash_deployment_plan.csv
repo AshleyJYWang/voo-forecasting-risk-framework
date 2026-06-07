@@ -1,0 +1,6 @@
+drawdown_label,drawdown_trigger,drawdown_trigger_pct,deploy_fraction_of_crash_cash,deploy_amount,deploy_amount_fmt,cumulative_deployed,cumulative_deployed_fmt,remaining_cash_after_trigger,remaining_cash_after_trigger_fmt,current_drawdown,current_drawdown_pct,trigger_status
+-5% pullback,-0.05,-5.0%,0.1,0.0,$0,0.0,$0,0.0,$0,-0.0250237853803498,-2.5%,NOT_TRIGGERED
+-10% correction,-0.1,-10.0%,0.2,0.0,$0,0.0,$0,0.0,$0,-0.0250237853803498,-2.5%,NOT_TRIGGERED
+-15% correction,-0.15,-15.0%,0.25,0.0,$0,0.0,$0,0.0,$0,-0.0250237853803498,-2.5%,NOT_TRIGGERED
+-20% bear market,-0.2,-20.0%,0.25,0.0,$0,0.0,$0,0.0,$0,-0.0250237853803498,-2.5%,NOT_TRIGGERED
+-30% major bear,-0.3,-30.0%,0.2,0.0,$0,0.0,$0,0.0,$0,-0.0250237853803498,-2.5%,NOT_TRIGGERED

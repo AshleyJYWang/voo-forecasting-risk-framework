@@ -1,0 +1,9 @@
+metric,probability,probability_pct
+Probability account ends below total contributions,0.02905,2.9%
+Probability account is ever below contributions during 24m,0.7051,70.5%
+Probability VOO price is lower after 24m,0.0124,1.2%
+Probability VOO has -10% drawdown during 24m,0.57385,57.4%
+Probability VOO has -20% drawdown during 24m,0.16105,16.1%
+Probability VOO has -30% drawdown during 24m,0.0,0.0%
+Probability ending gain is at least $500,0.87815,87.8%
+"Probability ending gain is at least $1,000",0.6939,69.4%

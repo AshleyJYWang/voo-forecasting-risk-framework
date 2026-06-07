@@ -1,0 +1,11 @@
+category,metric,value,formatted_value,interpretation
+market,Latest VOO price,678.0,$678,Current ETF price used by the model.
+market,Current drawdown from 12m high,-0.0250237853803498,-2.5%,near highs / normal noise
+market,Above 10-month moving average,1.0,True,Positive trend
+market,VIX,21.510000228881836,21.5,Elevated volatility
+forecast,Expected 12m return,0.15581323933695831,15.6%,Final model estimate.
+forecast,Expected 24m return,0.30858554775012537,30.9%,Final model estimate.
+risk,Probability 24m return is negative,0.008333333333333333,0.8%,Final downside probability estimate.
+risk,Probability account ends below contributions,0.02905,2.9%,Monte Carlo estimate for the actual contribution plan.
+risk,Probability -20% VOO drawdown within 24m,0.16105,16.1%,Monte Carlo drawdown-risk estimate.
+policy,Policy zone,6.0,GREEN,Continue monthly VOO buying. Extra lump sum is allowed only through drawdown-based deployment rules.

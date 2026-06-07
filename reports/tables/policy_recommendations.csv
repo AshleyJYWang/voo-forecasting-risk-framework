@@ -1,0 +1,6 @@
+rule_id,rule_name,condition,recommendation,status,reason
+R1,Scheduled monthly contribution,Always evaluate first,Continue $170/month into VOO if this is long-term money and emergency cash is separate.,ACTIVE,Monthly buying is more robust than trying to perfectly time entries.
+R2,Extra lump sum,Policy zone = GREEN,Extra lump sum is allowed only through drawdown-based deployment rules. Do not chase new highs with extra cash.,ALLOWED_WITH_RULES,Policy score = 6. Current drawdown = -2.5%.
+R3,Panic selling rule,VOO has a large drawdown,Do not sell solely because of drawdown. Re-check whether original time horizon and cash needs changed.,STANDING_RULE,Large drawdowns can occur even when the final long-term result is positive.
+R4,Pause rule,"Emergency fund, job/income, or near-term cash need changes","Pause new contributions only for personal cash-flow reasons, not because VOO had a normal red month.",STANDING_RULE,VOO volatility is expected. Personal liquidity constraints are the real reason to stop.
+R5,Risk reassessment,Drawdown and negative-return probabilities,No special risk action beyond scheduled monthly contribution.,NORMAL,"24m negative probability = 0.8%, 24m -20% drawdown probability = 16.1%, 24m -30% drawdown probability = 0.0%."
